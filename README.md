@@ -12,11 +12,19 @@
 - **Tools:** Git, GitHub, SQL Developer, Oracle EBS
 
 ## 🚀 Projects
-- **Health Professional Appointment Booking System**  
-  Full‑stack Java & MySQL application for scheduling and managing appointments.
-
-- **Traffic Light Control System**  
-  Java‑based system optimized to improve traffic signal timing using data‑driven logic.
+- Portfolio Website | HTML, CSS, JavaScript
+Developed a responsive personal portfolio website showcasing projects, technical skills, and professional experience.
+Implemented modern UI design principles and mobile-friendly layouts.
+Used GitHub Pages for deployment and version control through Git.
+- GPS Navigation Web Application | HTML, CSS, JavaScript
+Built an interactive navigation-style web application featuring dynamic user interface components and map-inspired workflows.
+Improved front-end development skills through responsive design and structured application architecture.
+- Job Finder Platform (jobbook) | JavaScript, HTML, CSS
+Developed a social-media-inspired job discovery platform with structured job listings and filtering functionality.
+Designed responsive interfaces focused on user engagement and usability.
+- Data Automation & Reporting | Python, Pandas
+Automated data cleaning and validation workflows, reducing manual processing time by 50%.
+Generated reports and improved data quality through programmatic validation techniques.
 
 ## 🌱 What I'm focused on
 - Writing clean, maintainable code
